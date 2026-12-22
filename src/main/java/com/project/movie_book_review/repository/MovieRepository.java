@@ -9,6 +9,7 @@ import java.util.List;
 import java.util.Optional;
 
 public interface MovieRepository extends JpaRepository<Movie, Integer> {
+    Movie findByTitle(String movieTitle);
     Optional<Movie> findAllMovieByTitle(String title);
     List<Movie> findAllByGenre(Genre genre);
     List<Movie> findAllByLanguage(Language language);

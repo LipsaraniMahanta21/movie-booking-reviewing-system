@@ -23,12 +23,12 @@ public class MovieController {
         return movieService.findMovie(title);
     }
 
-    @GetMapping("/{genre}")
+    @GetMapping("/genre/{genre}")
     public List<MovieResponse> getMoviesByGenre(@PathVariable Genre genre){
         return movieService.getMoviesByGenre(genre);
     }
 
-    @GetMapping("/{language}")
+    @GetMapping("/language/{language}")
     public List<MovieResponse> getMoviesByLanguage(@PathVariable Language language){
         return movieService.getMoviesByLanguage(language);
     }

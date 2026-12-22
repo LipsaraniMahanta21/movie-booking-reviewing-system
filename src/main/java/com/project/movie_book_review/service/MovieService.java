@@ -50,7 +50,7 @@ public class MovieService {
 
         List<Movie> movieList=movieRepository.findAllByLanguage(language);
 
-        if(!Objects.nonNull(movieList)){
+        if(Objects.nonNull(movieList)){
             List<MovieResponse> movieResponseList=
                     movieList.stream()
                             .sorted(Comparator.comparing(Movie::getRating, Comparator.reverseOrder()))
